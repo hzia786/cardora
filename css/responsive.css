@@ -1,0 +1,68 @@
+/* Accessibility & performance enhancements */
+:focus-visible {
+  outline: 3px solid #2196f3;
+  outline-offset: 2px;
+}
+
+button, .btn, .nav-link, .action-card, .card {
+  min-height: 44px; /* larger touch targets */
+  min-width: 44px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .card-animation {
+    animation: none;
+  }
+}
+
+/* Mobile-first game improvements */
+@media (max-width: 768px) {
+  .game-table {
+    padding: 0.5rem;
+  }
+  .hand {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    padding-bottom: 1rem;
+    -webkit-overflow-scrolling: touch;
+  }
+  .hand .card {
+    flex: 0 0 70px;
+    height: 100px;
+    font-size: 0.9rem;
+  }
+  .opponents {
+    font-size: 0.85rem;
+  }
+  .controls {
+    position: sticky;
+    bottom: 0;
+    background: var(--navy);
+    padding: 0.5rem;
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+  }
+  .lobby-controls, .hero-buttons {
+    flex-direction: column;
+  }
+  .players-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* High contrast support */
+@media (prefers-contrast: more) {
+  .card {
+    border: 2px solid #fff;
+  }
+  .btn-primary {
+    background: #1565c0;
+  }
+}

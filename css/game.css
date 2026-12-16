@@ -1,0 +1,21 @@
+.game-container {
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+.hand {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+  margin: 1rem 0;
+  min-height: 140px;
+}
+.hand .card {
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.hand .card:hover {
+  transform: translateY(-10px);
+}

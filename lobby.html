@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lobby - CARDORA</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/lobby.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">← CARDORA</a>
+    <div id="guest-profile" class="guest-profile">
+      <div class="avatar" id="guest-avatar"></div>
+      <span id="display-name">Connecting...</span>
+    </div>
+  </header>
+  <main class="lobby">
+    <div class="lobby-header">
+      <h1 id="room-name">Lobby</h1>
+      <div class="room-code">
+        Code: <strong id="room-code">------</strong>
+        <button id="copy-link" class="btn btn-secondary">Copy Invite Link</button>
+      </div>
+    </div>
+    <div id="players-list" class="players-grid"></div>
+    <div class="lobby-controls">
+      <button id="ready-btn" class="btn btn-primary">Ready</button>
+      <button id="start-btn" class="btn btn-primary" style="display:none">Start Game</button>
+      <button id="leave-btn" class="btn btn-secondary">Leave</button>
+    </div>
+    <div id="chat-box" class="chat-box">
+      <div id="chat-messages" class="messages"></div>
+      <input id="chat-input" type="text" placeholder="Type a message..." maxlength="200">
+    </div>
+  </main>
+  <script type="module" src="js/lobby.js"></script>
+</body>
+</html>

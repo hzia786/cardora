@@ -1,0 +1,53 @@
+.lobby {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+.lobby-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.room-code {
+  margin: 1rem 0;
+  font-size: 1.2rem;
+}
+.players-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+.player-card {
+  background: var(--navy-light);
+  padding: 1rem;
+  border-radius: 12px;
+  text-align: center;
+}
+.player-card.ready { border: 2px solid #4caf50; }
+.player-card.host::after { content: ' (Host)'; color: #ffd54f; }
+.lobby-controls {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin: 1rem 0;
+}
+.chat-box {
+  margin-top: 2rem;
+  border: 1px solid #2a3a5a;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.messages {
+  height: 200px;
+  overflow-y: auto;
+  padding: 1rem;
+  background: rgba(0,0,0,0.2);
+}
+.messages div { margin: 0.25rem 0; }
+#chat-input {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  background: var(--navy-light);
+  color: var(--text);
+}

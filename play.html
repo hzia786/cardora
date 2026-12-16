@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Play - CARDORA</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">← CARDORA</a>
+    <div class="guest-profile" id="guest-profile">
+      <div class="avatar" id="guest-avatar"></div>
+      <span id="display-name">Guest</span>
+    </div>
+  </header>
+  <main class="game-container">
+    <h1>Local Demo Game</h1>
+    <p>Full multiplayer coming in Phase 4. This is a basic local engine demo.</p>
+    <div id="game-status">Initializing...</div>
+    <div id="player-hand" class="hand"></div>
+    <button id="draw-btn" class="btn">Draw Card</button>
+    <div id="discard-pile"></div>
+  </main>
+  <script type="module" src="js/game-ui.js"></script>
+  <script src="js/guest.js"></script>
+  <script src="js/storage.js"></script>
+</body>
+</html>

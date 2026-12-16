@@ -1,0 +1,19 @@
+{
+  "name": "cardora",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "CARDORA - Instant Multiplayer Card Gaming Platform (UNO-style)",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "node tests/game-engine.test.js && node tests/rules.test.js && node tests/rooms.test.js && node tests/challenge.test.js"
+  },
+  "keywords": ["uno", "multiplayer", "card-game", "socket.io"],
+  "author": "CARDORA Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2"
+  },
+  "devDependencies": {}
+}

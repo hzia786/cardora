@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game - CARDORA</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="header">
+    <a href="lobby.html" class="logo">← Lobby</a>
+    <span id="room-info">Game</span>
+  </header>
+  <main class="game-table">
+    <div id="opponents" class="opponents"></div>
+    <div class="center">
+      <div id="discard" class="discard-area"></div>
+      <div id="current-color" class="color-indicator"></div>
+      <div id="direction">→</div>
+    </div>
+    <div id="my-hand" class="hand" role="list" aria-label="Your cards"></div>
+    <div class="controls">
+      <button id="draw-btn" class="btn" aria-label="Draw a card">Draw</button>
+      <button id="uno-btn" class="btn btn-secondary" aria-label="Call UNO">UNO!</button>
+    </div>
+    <div id="status" aria-live="polite">Waiting for game...</div>
+    <div id="chat-mini" style="margin-top:1rem">
+      <input id="chat-input" placeholder="Chat..." style="width:100%; padding:0.5rem">
+    </div>
+  </main>
+  <script type="module" src="js/game-client.js"></script>
+</body>
+</html>

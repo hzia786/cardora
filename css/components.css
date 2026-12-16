@@ -1,0 +1,12 @@
+.icon-btn {
+  background: none;
+  border: none;
+  color: var(--text);
+  font-size: 1.25rem;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+.display-name {
+  font-weight: 500;
+}

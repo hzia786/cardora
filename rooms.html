@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Public Rooms - CARDORA</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    .rooms-list { max-width: 700px; margin: 2rem auto; }
+    .room-item { background: var(--navy-light); padding: 1rem; margin: 0.5rem 0; border-radius: 8px; display: flex; justify-content: space-between; align-items: center; }
+    .room-item button { margin-left: 1rem; }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">← CARDORA</a>
+    <span id="display-name">Guest</span>
+  </header>
+  <main>
+    <h1 style="text-align:center; margin:2rem 0">Public Rooms</h1>
+    <div id="rooms-list" class="rooms-list">Loading...</div>
+    <div style="text-align:center; margin:2rem">
+      <button id="refresh-btn" class="btn">Refresh</button>
+      <a href="lobby.html?create=1" class="btn btn-primary">Create New Room</a>
+    </div>
+  </main>
+  <script type="module" src="js/rooms.js"></script>
+</body>
+</html>
