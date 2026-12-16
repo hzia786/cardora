@@ -209,6 +209,9 @@ export function setupSocket(io) {
         cb?.({ error: 'Cannot spectate' });
       }
     });
+
+    // Chat
+    socket.on('chat:message', ({ text }) => {
       const guest = guestManager.getGuestBySocket(socket.id);
       if (!guest || !text || text.length > 200) return;
       const room = roomManager.getRoomByPlayer(guest.id);
